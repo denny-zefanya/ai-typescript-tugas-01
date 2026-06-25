@@ -1,0 +1,31 @@
+{
+  "name": "ai-typescript-tugas-01",
+  "version": "1.0.0",
+  "description": "Tugas TypeScript untuk contoh penggunaan LLM, structured output, dan Tavily search.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "case01": "tsx src/case01.ts",
+    "case02": "tsx src/case02.ts",
+    "case03": "tsx src/case03.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.34.4",
+  "devDependencies": {
+    "@types/node": "^26.0.0",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "@anvia/core": "^0.7.1",
+    "@anvia/openai": "^0.3.13",
+    "@tavily/core": "^0.7.6",
+    "core": "link:@tavily\\core",
+    "dotenv": "^17.4.2",
+    "openai": "link:@anvia\\openai",
+    "zod": "^4.4.3"
+  }
+}
